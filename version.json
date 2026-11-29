@@ -1,6 +1,6 @@
 {
     "version":  "3.2.0",
-    "file":  "https://github.com/zeushill/zeuskit-dist/releases/download/v3.2.0/zeuscraft-ai-3.2.0.zip",
+    "file":  "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.2.0/zeuscraft-ai-3.2.0.zip",
     "releasedAt":  "2026-11-25",
     "notes":  "이름을 zeuscraft-ai 로 바꿨습니다 (확장·Flow 연결 도구 v6.1) · 아이콘을 제우스의 Z 로 교체 · 저장 폴더와 배포 zip 이름도 zeuscraft-ai 로 통일"
 }
