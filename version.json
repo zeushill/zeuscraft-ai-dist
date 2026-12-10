@@ -1,6 +1,6 @@
 {
     "version":  "3.3.0",
     "file":  "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.3.0/zeuscraft-ai-3.3.0.zip",
-    "releasedAt":  "2026-12-02",
-    "notes":  "유튜브 스튜디오·볼케이노킷 이식분(vk) 추가 · 연결 도구 zeuscraft-ai v6.1 전환 · v6.1 버전 판정 고침 · 묶음 10장 상한"
+    "releasedAt":  "2026-12-11",
+    "notes":  "유튜브 중계 포트 자동 선택(17880/17881) · 댓글 등록·고정 고침 · 작업 창 하나로 · 디버깅 막대 숨김 · AI 가이드 보강"
 }
