@@ -1,6 +1,6 @@
 {
-    "version":  "3.4.0",
-    "file":  "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.4.0/zeuscraft-ai-3.4.0.zip",
-    "releasedAt":  "2026-12-12",
-    "notes":  "볼케이노킷 2.0.83 반영(Flow 설정 고르기 개편·묶음 수집 안정화·피드 배지·보관함·탭 이름표) · Flow 이미지 생성 차단 제거 — Zeuskit 없이 zeuscraft-ai 하나로"
+    "version": "3.4.1",
+    "file": "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.4.1/zeuscraft-ai-3.4.1.zip",
+    "releasedAt": "2026-12-13",
+    "notes": "피드 배지(썸네일 위 날짜·조회수 표시) 제거 — 3.4.0 에서 배지 기능만 뺀 판"
 }
