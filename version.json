@@ -1,6 +1,6 @@
 {
-    "version": "3.4.1",
-    "file": "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.4.1/zeuscraft-ai-3.4.1.zip",
-    "releasedAt": "2026-12-13",
-    "notes": "피드 배지(썸네일 위 날짜·조회수 표시) 제거 — 3.4.0 에서 배지 기능만 뺀 판"
+    "version":  "3.4.2",
+    "file":  "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.4.2/zeuscraft-ai-3.4.2.zip",
+    "releasedAt":  "2026-12-23",
+    "notes":  "유튜브 제어를 브라우저 탭 하나로만 — 작업 이름마다 탭이 쌓이던 문제 수정(이름과 상관없이 같은 탭을 쓰고 나머지 탭은 닫음)"
 }
