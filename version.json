@@ -1,6 +1,6 @@
 {
-    "version":  "3.4.2",
-    "file":  "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.4.2/zeuscraft-ai-3.4.2.zip",
-    "releasedAt":  "2026-12-23",
-    "notes":  "유튜브 제어를 브라우저 탭 하나로만 — 작업 이름마다 탭이 쌓이던 문제 수정(이름과 상관없이 같은 탭을 쓰고 나머지 탭은 닫음)"
+    "version":  "3.4.3",
+    "file":  "https://github.com/zeushill/zeuscraft-ai-dist/releases/download/v3.4.3/zeuscraft-ai-3.4.3.zip",
+    "releasedAt":  "2026-12-24",
+    "notes":  "윈도우 카카오톡 — 채팅창 열기(kakaotalk_open_room) 추가, 메시지 보내기 64비트 오류 수정"
 }
